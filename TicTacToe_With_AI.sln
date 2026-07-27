@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TicTacToe_With_AI", "TicTacToe_With_AI\TicTacToe_With_AI.vcxproj", "{FAEDD4CB-2FFA-45A1-BBA1-088C6C9D5324}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FAEDD4CB-2FFA-45A1-BBA1-088C6C9D5324}.Debug|Win32.ActiveCfg = Debug|Win32
+		{FAEDD4CB-2FFA-45A1-BBA1-088C6C9D5324}.Debug|Win32.Build.0 = Debug|Win32
+		{FAEDD4CB-2FFA-45A1-BBA1-088C6C9D5324}.Release|Win32.ActiveCfg = Release|Win32
+		{FAEDD4CB-2FFA-45A1-BBA1-088C6C9D5324}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
